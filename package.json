@@ -1,0 +1,13 @@
+{
+  "name": "postman-api-test-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample Postman and Newman API test suite",
+  "scripts": {
+    "test": "newman run booking-api.postman_collection.json -e practice.postman_environment.json",
+    "test:report": "newman run booking-api.postman_collection.json -e practice.postman_environment.json -r cli,json --reporter-json-export reports/result.json"
+  },
+  "devDependencies": {
+    "newman": "^6.2.3"
+  }
+}
